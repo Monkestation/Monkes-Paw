@@ -1,4 +1,4 @@
-
+// LUCY TODO: delete this file after 13272 lands (stasis check lives in its on_life)
 ///how many vampires exist in each house
 #define VAMPIRES_PER_HOUSE 5
 ///maximum a vampire will drain, they will drain less if they hit their cap
